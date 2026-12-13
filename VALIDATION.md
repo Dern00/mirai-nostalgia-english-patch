@@ -1,4 +1,31 @@
-# Mirai Nostalgia English Patch v1.0 · Validation notes
+# Mirai Nostalgia English Patch v1.1 · Validation notes
+
+## Quotation marks and word wrapping
+
+The v1.1 build adds straight quotation marks to 39,014 dialogue records in 106 scripts. I checked the packaged text for both textbox modes and the backlog, including the 12 shared dialogue boxes and the existing ruby readings. Narration, choice labels and scene titles retain their original wording.
+
+I tested all 23 lines that newly reached the row limit in both textbox modes. The quotes fit in all 46 captures. Other tests covered two scenes with simultaneous speech, the long timed introduction, both responses to the April 12 invitation, the backlog and saving and loading.
+
+## Upgrading from English v1.0
+
+The hotfix contains only the 106 updated scripts. Applying it over the published v1.0 patch produced the same 128 game files as the full v1.1 patch and left the test saves unchanged. The hotfix leaves the v1.0 documentation in place. Both v1.1 downloads reproduced byte for byte in repeat builds.
+
+Older English saves can retain unquoted dialogue for the current script. A test save on Nono’s route picked up the new punctuation when the date advanced from April 22 to April 23. A new v1.1 save kept the quotation marks on reload.
+
+## Test scope
+
+I tested the 32-bit and 64-bit clients on Japanese-locale Windows and used an English (US) Locale Emulator profile for a separate 32-bit check. Both clients are unchanged from v1.0. The v1.1 tests were targeted. The full route runs and native English Windows checks below were performed during v1.0 development.
+
+## Verify your v1.1 download
+
+Use the checksum for the [full patch](Mirai-Nostalgia-English-Patch-v1.1.zip.sha256) or the [hotfix](Mirai-Nostalgia-Hotfix-v1.0-to-v1.1.zip.sha256). To check either download, run the corresponding PowerShell command in its folder.
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Mirai-Nostalgia-English-Patch-v1.1.zip'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\Mirai-Nostalgia-Hotfix-v1.0-to-v1.1.zip'
+```
+
+# English patch v1.0 · Original validation notes
 
 Testing used the Japanese Windows edition on Windows 11 with an English (US) system locale, MS Gothic and a folder path containing only ASCII characters. The final ZIP includes the Japanese 1.01 update.
 

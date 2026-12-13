@@ -1,12 +1,17 @@
-![Mirai Nostalgia English Patch v1.0 with all five heroines](banner.png)
+![Mirai Nostalgia English Patch with all five heroines](banner.png)
 
 # Mirai Nostalgia English Patch
 
 An unofficial English translation of *Mirai Nostalgia* (未来ノスタルジア), a visual novel by **Purple Software** for Windows.
 
-**v1.0 · All five routes, bonus scenes, menus and story artwork · Japanese 1.01 update included**
+**v1.1 · All five routes, bonus scenes, menus and story artwork · Japanese 1.01 update included**
 
-[![Download v1.0](download.svg)](https://github.com/Dern00/mirai-nostalgia-english-patch/releases/download/v1.0/Mirai-Nostalgia-English-Patch-v1.0.zip)
+[![Download full patch v1.1](download.svg)](https://github.com/Dern00/mirai-nostalgia-english-patch/releases/download/v1.1/Mirai-Nostalgia-English-Patch-v1.1.zip)
+
+**Already have v1.0?** [Download the 12.8 MiB hotfix](https://github.com/Dern00/mirai-nostalgia-english-patch/releases/download/v1.1/Mirai-Nostalgia-Hotfix-v1.0-to-v1.1.zip) · [Upgrade instructions](#upgrading-from-v10)
+
+**New in v1.1**  
+Fixed missing quotation marks around spoken dialogue and adjusted wrapping in both textbox modes and the backlog.
 
 [Installation](#installation) · [Existing saves](#existing-saves) · [Removing the patch](#removing-the-patch) · [Workflow](#workflow) · [Report an issue](https://github.com/Dern00/mirai-nostalgia-english-patch/issues)
 
@@ -22,13 +27,19 @@ I used AI to translate the game from the Japanese script. The [seven-phase workf
 
 ## Requirements
 
-You’ll need the complete Japanese Windows edition of *Mirai Nostalgia*, version **1.00 or 1.01**. You can check `UPDATE_VER` in `update.log` for `100` or `101`. Testing used Windows 11 with the English (US) system locale and MS Gothic installed.
+You’ll need the complete Japanese Windows edition of *Mirai Nostalgia*, version **1.00 or 1.01**. You can check `UPDATE_VER` in `update.log` for `100` or `101`. The v1.0 clients were tested on Windows 11 with the English (US) system locale and MS Gothic installed. Both clients are unchanged in v1.1.
 
-The ZIP includes Purple Software's Official v1.01 update with the localized 64-bit client. 
+The full ZIP includes Purple Software’s official 1.01 update with the localized 64-bit client.
 ## Installation
 
+### Upgrading from v1.0
+
+If you’ve only downloaded v1.0, install it before applying the hotfix. Once v1.0 is installed, close the game and back up your saves. Extract the hotfix into the same folder as `cmvs64.exe` and `cmvs32.exe`. Merge the `data` folders and replace the 106 scripts in `data/code`. The hotfix leaves your settings and saves in place. You can also install the full v1.1 patch over v1.0. Choose just one v1.1 download.
+
+### First installation
+
 1. Close the game. Back up the entire game folder and your saves. Make a separate copy to play in, using a simple path such as `C:\Games\Mirai Nostalgia`.
-2. Download the **v1.0 patch ZIP** above. On the release page, choose `Mirai-Nostalgia-English-Patch-v1.0.zip` (927 MiB). GitHub’s automatic source archives contain the project documentation.
+2. Download the **full v1.1 patch ZIP** above. On the release page, choose `Mirai-Nostalgia-English-Patch-v1.1.zip` (927 MiB). GitHub’s automatic source archives contain the project documentation.
 3. Extract the ZIP directly into the copy containing `cmvs64.exe` and `cmvs32.exe`. Merge the `data` folders and allow the 14 file replacements.
 4. Start `cmvs64.exe` or `cmvs32.exe` and choose **New Game**. The title bar should show **Mirai Nostalgia [ver.1.01]**.
 
@@ -44,7 +55,9 @@ Press **Enter** to advance, **F2** to save and **F7** to open the backlog. Click
 
 ## Existing saves
 
-Keep your original saves with your backup. The patch uses a separate English settings profile. I recommend starting a new game because an older save may point to a different line in the translated script.
+You can continue from a v1.0 English save. If you load a save midchapter, the current scene may still show the old punctuation until the next script loads. In testing on Nono’s route, quotation marks appeared when April 22 changed to April 23. Earlier backlog entries may keep the old text. Keep a backup, since compatibility with every save hasn’t been verified.
+
+For a first installation over the Japanese game, start a new game. The patch uses a separate English settings profile.
 
 ## Removing the patch
 
@@ -80,7 +93,7 @@ One detail I especially wanted to preserve was the use of **ruby text** when the
 
 ## Verification and feedback
 
-The [v1.0 release](https://github.com/Dern00/mirai-nostalgia-english-patch/releases/tag/v1.0) includes the ZIP and its [SHA-256 checksum](Mirai-Nostalgia-English-Patch-v1.0.zip.sha256). See the [validation notes](VALIDATION.md) for test coverage and the [release metadata](RELEASES.json) for the file list.
+The [v1.1 release](https://github.com/Dern00/mirai-nostalgia-english-patch/releases/tag/v1.1) includes both downloads. Compare the SHA-256 of your ZIP with the checksum for the [full patch](Mirai-Nostalgia-English-Patch-v1.1.zip.sha256) or the [hotfix](Mirai-Nostalgia-Hotfix-v1.0-to-v1.1.zip.sha256). See the [validation notes](VALIDATION.md) for test coverage and [release metadata](RELEASES.json) for both file lists.
 
 When [reporting an issue](https://github.com/Dern00/mirai-nostalgia-english-patch/issues), include your game version, which executable you launched, the route or menu, and the steps to reproduce it. For text issues, a screenshot, the in-game date and your textbox mode help locate the line. Please mark story spoilers.
 
