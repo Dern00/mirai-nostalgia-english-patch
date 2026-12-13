@@ -1,4 +1,4 @@
-![Mirai Nostalgia logo against the evening sky](banner.svg)
+![Mirai Nostalgia English Patch v1.0 with all five heroines](banner.png)
 
 # Mirai Nostalgia English Patch
 
@@ -87,4 +87,4 @@ When [reporting an issue](https://github.com/Dern00/mirai-nostalgia-english-patc
 
 ## Credits
 
-Original game, story, artwork, music, voices and logo by **[Purple Software](https://www.purplesoftware.jp/products/miranosu/index.html)** and the credited creators. The header uses the title artwork from the original opening.
+Original game, story, artwork, music, voices and logo by **[Purple Software](https://www.purplesoftware.jp/products/miranosu/index.html)** and the credited creators. The header pairs the original character artwork from the game’s title screen with custom English lettering and a clock motif.
