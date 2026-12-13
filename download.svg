@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 218 45" width="218" height="45" role="img" aria-labelledby="title">
+  <title id="title">Download v1.0</title>
+  <defs><linearGradient id="plum" x2="0" y2="100%"><stop stop-color="#80355e"/><stop offset="1" stop-color="#541e46"/></linearGradient></defs>
+  <rect x=".75" y=".75" width="216.5" height="43.5" rx="6" fill="url(#plum)" stroke="#e7b68d" stroke-width="1.5"/>
+  <path d="M23 12v14m-5-5 5 5 5-5m-12 7v4h14v-4" fill="none" stroke="#ffe2b8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="47" y="28" fill="#fff9f1" font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="600">Download v1.0</text>
+</svg>
