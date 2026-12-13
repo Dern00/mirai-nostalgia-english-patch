@@ -24,8 +24,7 @@ I used AI to translate the game from the Japanese script. The [seven-phase workf
 
 You’ll need the complete Japanese Windows edition of *Mirai Nostalgia*, version **1.00 or 1.01**. You can check `UPDATE_VER` in `update.log` for `100` or `101`. Testing used Windows 11 with the English (US) system locale and MS Gothic installed.
 
-The ZIP includes [Purple Software’s 1.01 update](https://www.purplesoftware.jp/support/s_miranosu.html) with the localized 64-bit client. **Use the English ZIP on its own.** Running the Japanese updater afterward will restore Japanese dialogue.
-
+The ZIP includes Purple Software's Official v1.01 update with the localized 64-bit client. 
 ## Installation
 
 1. Close the game. Back up the entire game folder and your saves. Make a separate copy to play in, using a simple path such as `C:\Games\Mirai Nostalgia`.
