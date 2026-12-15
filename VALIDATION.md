@@ -16,6 +16,10 @@ Older English saves can retain unquoted dialogue for the current script. A test 
 
 I tested the 32-bit and 64-bit clients on Japanese-locale Windows and used an English (US) Locale Emulator profile for a separate 32-bit check. Both clients are unchanged from v1.0. The v1.1 tests were targeted. The full route runs and native English Windows checks below were performed during v1.0 development.
 
+## DMM download edition
+
+I purchased a copy from DMM and tested it with English patch v1.1 installed. The game launched successfully with the Windows system locale set to Japanese and with it set to English. Soft Denchi DRM did not interfere. This DMM test covered startup only.
+
 ## Verify your v1.1 download
 
 Use the checksum for the [full patch](Mirai-Nostalgia-English-Patch-v1.1.zip.sha256) or the [hotfix](Mirai-Nostalgia-Hotfix-v1.0-to-v1.1.zip.sha256). To check either download, run the corresponding PowerShell command in its folder.

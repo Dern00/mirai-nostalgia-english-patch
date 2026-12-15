@@ -30,6 +30,9 @@ I used AI to translate the game from the Japanese script. The [seven-phase workf
 You’ll need the complete Japanese Windows edition of *Mirai Nostalgia*, version **1.00 or 1.01**. You can check `UPDATE_VER` in `update.log` for `100` or `101`. The v1.0 clients were tested on Windows 11 with the English (US) system locale and MS Gothic installed. Both clients are unchanged in v1.1.
 
 The full ZIP includes Purple Software’s official 1.01 update with the localized 64-bit client.
+
+**[DMM download edition](VALIDATION.md#dmm-download-edition)** — The game launched with English patch v1.1 under both Japanese and English Windows system locales. Soft Denchi DRM did not interfere with either launch.
+
 ## Installation
 
 ### Upgrading from v1.0
@@ -44,6 +47,16 @@ If you’ve only downloaded v1.0, install it before applying the hotfix. Once v1
 4. Start `cmvs64.exe` or `cmvs32.exe` and choose **New Game**. The title bar should show **Mirai Nostalgia [ver.1.01]**.
 
 The patch uses loose files. You don’t need an installer, delta patcher, separate launcher or locale emulator on the tested setup.
+
+### Launching the game
+
+| What you want to do | Executables |
+| --- | --- |
+| **Play the game** | **`cmvs64.exe`** or **`cmvs32.exe`** |
+| Change settings | `cmvsConfig64.exe` or `cmvsConfig32.exe` |
+| Check game files | `cmvsCheck64.exe` or `cmvsCheck32.exe` |
+
+If one game executable won’t start, try the other. If neither starts, [report the issue](https://github.com/Dern00/mirai-nostalgia-english-patch/issues) with your game edition, Windows system locale, any error message and whether the unpatched game launches.
 
 ## Display and controls
 
