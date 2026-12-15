@@ -31,7 +31,7 @@ You’ll need the complete Japanese Windows edition of *Mirai Nostalgia*, versio
 
 The full ZIP includes Purple Software’s official 1.01 update with the localized 64-bit client.
 
-**[DMM download edition](VALIDATION.md#dmm-download-edition)** — The game launched with English patch v1.1 under both Japanese and English Windows system locales. Soft Denchi DRM did not interfere with either launch.
+**[DMM download edition](VALIDATION.md#dmm-download-edition)** — The game launched with English patch v1.1 under both Japanese and English Windows system locales. Soft Denchi DRM did not interfere with the patched game in these tests.
 
 ## Installation
 
@@ -56,7 +56,9 @@ The patch uses loose files. You don’t need an installer, delta patcher, separa
 | Change settings | `cmvsConfig64.exe` or `cmvsConfig32.exe` |
 | Check game files | `cmvsCheck64.exe` or `cmvsCheck32.exe` |
 
-If one game executable won’t start, try the other. If neither starts, [report the issue](https://github.com/Dern00/mirai-nostalgia-english-patch/issues) with your game edition, Windows system locale, any error message and whether the unpatched game launches.
+**If `cmvs64.exe` appears in Task Manager but no game window opens, try `cmvs32.exe`.** I saw this on a fresh, unpatched DMM install with the Windows system locale set to Japanese. The 32-bit client launched normally. After I applied English patch v1.1, both clients launched normally under the same locale.
+
+If neither game executable starts, [report the issue](https://github.com/Dern00/mirai-nostalgia-english-patch/issues) with your game edition, Windows system locale, any error message and whether the unpatched game launches.
 
 ## Display and controls
 

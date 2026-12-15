@@ -18,7 +18,14 @@ I tested the 32-bit and 64-bit clients on Japanese-locale Windows and used an En
 
 ## DMM download edition
 
-I purchased a copy from DMM and tested it with English patch v1.1 installed. The game launched successfully with the Windows system locale set to Japanese and with it set to English. Soft Denchi DRM did not interfere. This DMM test covered startup only.
+I tested startup on a copy I purchased from DMM. With the Windows system locale set to **Japanese**, I tried both game executables before and after applying the English patch.
+
+| DMM installation | `cmvs32.exe` | `cmvs64.exe` |
+| --- | --- | --- |
+| Fresh, unpatched | Launched normally | Process visible in Task Manager, but no game window appeared |
+| English patch v1.1 | Launched normally | Launched normally |
+
+The patched game also launched with the Windows system locale set to **English**. Soft Denchi DRM did not interfere with the patched game in these tests. The cause of the unpatched 64-bit startup issue is unknown.
 
 ## Verify your v1.1 download
 
