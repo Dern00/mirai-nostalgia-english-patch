@@ -37,13 +37,15 @@ The full ZIP includes Purple Software’s official 1.01 update with the localize
 
 ## Installation
 
+**Upgrading from English v1.0 or v1.1? You don’t need to start a new game.** After installing v1.2, choose **Continue** and load your [existing English save](#existing-saves).
+
 ### Upgrading from v1.1
 
 Close the game and back up your saves. Extract the **v1.1 to v1.2 hotfix** into the folder containing `cmvs64.exe` and `cmvs32.exe`. Merge the `data` folders and replace the nine scripts in `data/code`. The hotfix leaves your settings, saves and v1.1 documentation in place.
 
-**Still on English v1.0?** Use the full v1.2 ZIP below. Back up your game folder and saves first. Allow all replacements, including the earlier scripts and default settings. You can resume from an [existing English save](#existing-saves).
+**Still on English v1.0?** Use the full v1.2 ZIP and follow steps 1–3 below. Back up your game folder and saves first. Allow all replacements, including the earlier scripts and default settings.
 
-### First installation
+### First installation on the Japanese game
 
 1. Close the game. Back up the entire game folder and your saves. Make a separate copy to play in, using a simple path such as `C:\Games\Mirai Nostalgia`.
 2. Download the **full v1.2 patch ZIP** above. On the release page, choose `Mirai-Nostalgia-English-Patch-v1.2.zip` (927 MiB). GitHub’s automatic source archives contain the project documentation.
@@ -74,9 +76,11 @@ Press **Enter** to advance, **F2** to save and **F7** to open the backlog. Click
 
 ## Existing saves
 
-You can continue from a v1.0 or v1.1 English save. A midchapter save may retain the wording or punctuation it stored for that script. In testing on Nono’s route, an April 23 save kept the earlier wording. Loading an April 22 save and advancing into April 23 showed the revised line. Older backlog entries may keep their original text. Keep a backup, since only selected saves were tested.
+**English v1.0 and v1.1 saves** — Choose **Continue** and load your save as usual. If you saved midchapter, you may still see the old wording or punctuation for the rest of that script. **Keep playing.** The updated text takes effect when the game loads the next script, often when the in-game date changes. Older backlog entries may keep their original text.
 
-For a first installation over the Japanese game, start a new game. The patch uses a separate English settings profile.
+On Nono’s route, loading an April 23 save kept the old wording for that day. Playing from an April 22 save into April 23 showed the revised line. Keep a backup of your saves, since only selected saves were tested.
+
+**First time playing in English?** Choose **New Game** if you’re switching from the original Japanese game. The English patch uses a separate settings profile.
 
 ## Removing the patch
 
