@@ -1,3 +1,22 @@
+# Mirai Nostalgia English Patch v1.2 · Validation notes
+
+## Minor Honorific Text Adjustments (12 lines changed in total)
+
+The hotfix replaces nine scripts in English v1.1. I compared the two packages and verified that all 128 game files match when the hotfix is applied to a stock v1.1 patch. Both clients, the artwork, the movies and the Japanese 1.01 update are unchanged.
+
+I checked the packaged text against the English script for both textbox modes and the backlog. The v1.1 quotation marks remain on all 39,014 dialogue records. No other dialogue or narration changed.
+
+## Continuing from an English save
+
+I tested the hotfix on a separate v1.1 installation with the 64-bit client on Japanese-locale Windows. I loaded two saves made before updating on Nono’s route.
+
+- Loading April 23 directly kept the previous wording in that script.
+- Loading April 22 and advancing into April 23 showed the revised wording. I checked the same line in Fixed, Floating and the backlog, then verified that a new v1.2 save reloaded with the revised text.
+
+These were targeted checks. I didn’t replay all routes or retest every locale and client combination for v1.2. Keep a backup of your saves.
+
+Compare your ZIP’s SHA-256 with the checksum for the [full patch](Mirai-Nostalgia-English-Patch-v1.2.zip.sha256) or the [v1.1 to v1.2 hotfix](Mirai-Nostalgia-Hotfix-v1.1-to-v1.2.zip.sha256).
+
 # Mirai Nostalgia English Patch v1.1 · Validation notes
 
 ## Quotation marks and word wrapping
