@@ -6,7 +6,7 @@ An unofficial English translation of *Mirai Nostalgia* (未来ノスタルジア
 
 **v1.2 · All five routes, bonus scenes, menus and story artwork · Japanese 1.01 update included**
 
-[![Download full patch v1.2](download.svg)](https://github.com/Dern00/mirai-nostalgia-english-patch/releases/download/v1.2/Mirai-Nostalgia-English-Patch-v1.2.zip)
+[![Download full patch v1.2](download.svg?v=1.2)](https://github.com/Dern00/mirai-nostalgia-english-patch/releases/download/v1.2/Mirai-Nostalgia-English-Patch-v1.2.zip)
 
 **Already have v1.1?** [Download the 1.15 MiB hotfix](https://github.com/Dern00/mirai-nostalgia-english-patch/releases/download/v1.2/Mirai-Nostalgia-Hotfix-v1.1-to-v1.2.zip) · [Upgrade instructions](#upgrading-from-v11)
 
